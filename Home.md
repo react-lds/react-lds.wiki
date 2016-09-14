@@ -4,3 +4,4 @@ This wiki contains blueprints for new components to help writing consistent comp
 ---
  - [Stateless Component](https://github.com/propertybase/react-lds/wiki/Stateless-Component)
  - [Stateful Component](https://github.com/propertybase/react-lds/wiki/Stateful-Component)
+ - [Form Component](https://github.com/propertybase/react-lds/wiki/Form-Component)

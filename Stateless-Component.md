@@ -65,7 +65,7 @@ describe('<Component />', () => {
 // If the component just exports a default component, use this syntax
 export { default as Component } from './Component';
 // Otherwise export the component directly
-export { Component } from './Component';
+export Component from './Component';
 ```
 ### Exports
 

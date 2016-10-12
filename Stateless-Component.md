@@ -34,9 +34,7 @@ export default Component;
 import React from 'react';
 import { shallow } from 'enzyme';
 
-import { Component } from '../';
-
-jest.unmock('../Component');
+import Component from '../Component';
 
 describe('<Component />', () => {
   let mounted = null;

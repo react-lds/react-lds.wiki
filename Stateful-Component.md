@@ -47,8 +47,6 @@ import { shallow } from 'enzyme';
 
 import Component from '../Component';
 
-
-
 describe('<Component />', () => {
   let mounted = null;
 

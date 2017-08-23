@@ -34,7 +34,7 @@ import { shallow } from 'enzyme';
 
 import { Component } from '../Component';
 
-const getComponent = (props = {}) => shallow(<Component {...props />);
+const getComponent = (props = {}) => shallow(<Component {...props} />);
 
 describe('<Component />', () => {
   it('applies className and rest-properties', () => {
